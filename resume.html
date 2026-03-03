@@ -1,0 +1,320 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Khushal | Professional Resume</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --primary: #2563eb;
+            --text-dark: #1f2937;
+            --text-muted: #4b5563;
+            --bg-light: #f9fafb;
+            --border: #e5e7eb;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Inter', sans-serif;
+            line-height: 1.6;
+            color: var(--text-dark);
+            background: #fff;
+            padding: 40px 20px;
+        }
+
+        .resume-container {
+            max-width: 850px;
+            margin: 0 auto;
+            border: 1px solid var(--border);
+            padding: 50px;
+            box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1);
+        }
+
+        @media print {
+            body {
+                padding: 0;
+                background: none;
+            }
+
+            .resume-container {
+                box-shadow: none;
+                border: none;
+                padding: 0;
+                width: 100%;
+            }
+
+            .no-print {
+                display: none;
+            }
+        }
+
+        header {
+            text-align: center;
+            margin-bottom: 30px;
+            border-bottom: 2px solid var(--primary);
+            padding-bottom: 20px;
+        }
+
+        h1 {
+            font-size: 32px;
+            font-weight: 700;
+            color: var(--primary);
+            letter-spacing: -0.5px;
+            margin-bottom: 5px;
+            text-transform: uppercase;
+        }
+
+        .contact-info {
+            display: flex;
+            justify-content: center;
+            gap: 20px;
+            font-size: 14px;
+            color: var(--text-muted);
+            flex-wrap: wrap;
+        }
+
+        .contact-info span {
+            display: flex;
+            align-items: center;
+            gap: 5px;
+        }
+
+        section {
+            margin-bottom: 25px;
+        }
+
+        h2 {
+            font-size: 18px;
+            font-weight: 700;
+            text-transform: uppercase;
+            color: var(--primary);
+            border-bottom: 1px solid var(--border);
+            margin-bottom: 15px;
+            padding-bottom: 5px;
+        }
+
+        .summary p {
+            font-size: 15px;
+            color: var(--text-muted);
+            text-align: justify;
+        }
+
+        .skills-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 20px;
+        }
+
+        .skill-category h3 {
+            font-size: 14px;
+            font-weight: 600;
+            margin-bottom: 8px;
+            color: var(--text-dark);
+        }
+
+        .skill-category p {
+            font-size: 14px;
+            color: var(--text-muted);
+        }
+
+        .project-item {
+            margin-bottom: 15px;
+        }
+
+        .project-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: baseline;
+            margin-bottom: 5px;
+        }
+
+        .project-name {
+            font-size: 16px;
+            font-weight: 600;
+            color: var(--text-dark);
+        }
+
+        .project-tech {
+            font-size: 13px;
+            font-weight: 500;
+            color: var(--primary);
+            background: #eff6ff;
+            padding: 2px 8px;
+            border-radius: 4px;
+        }
+
+        .project-desc {
+            font-size: 14px;
+            color: var(--text-muted);
+            margin-bottom: 5px;
+        }
+
+        .project-bullets {
+            list-style-type: square;
+            margin-left: 20px;
+            font-size: 14px;
+            color: var(--text-muted);
+        }
+
+        .education-item {
+            display: flex;
+            justify-content: space-between;
+            margin-bottom: 5px;
+        }
+
+        .edu-school {
+            font-weight: 600;
+            font-size: 15px;
+        }
+
+        .edu-degree {
+            font-size: 14px;
+            color: var(--text-muted);
+        }
+
+        .edu-date {
+            font-size: 14px;
+            color: var(--text-muted);
+        }
+
+        .btn-print {
+            display: inline-block;
+            margin-bottom: 20px;
+            padding: 10px 20px;
+            background: var(--primary);
+            color: white;
+            text-decoration: none;
+            border-radius: 6px;
+            font-weight: 600;
+            font-size: 14px;
+            transition: opacity 0.2s;
+        }
+
+        .btn-print:hover {
+            opacity: 0.9;
+        }
+
+        .back-link {
+            display: inline-block;
+            margin-bottom: 20px;
+            margin-left: 10px;
+            color: var(--text-muted);
+            text-decoration: none;
+            font-size: 14px;
+        }
+
+        .back-link:hover {
+            color: var(--primary);
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="no-print" style="max-width: 850px; margin: 0 auto;">
+        <a href="javascript:window.print()" class="btn-print">Print / Download as PDF</a>
+        <a href="index.html" class="back-link">← Back to Portfolio</a>
+    </div>
+
+    <div class="resume-container">
+        <header>
+            <h1>Khushal</h1>
+            <div class="contact-info">
+                <span>📍 Surat, India</span>
+                <span>📧 23bmiit089@example.com</span>
+                <span>🔗 Khushal Savaliya</span>
+                <span>💻 github.com/khushal</span>
+            </div>
+        </header>
+
+        <section class="summary">
+            <h2>Professional Summary</h2>
+            <p>
+                Highly motivated Full Stack Developer with strong expertise in backend development and database-driven
+                applications.
+                Proficient in designing and building scalable, user-friendly web solutions that solve complex real-world
+                problems.
+                Adaptable and fast learner with a deep understanding of core programming concepts and a commitment to
+                delivering high-quality, efficient code.
+            </p>
+        </section>
+
+        <section class="skills">
+            <h2>Technical Skills</h2>
+            <div class="skills-grid">
+                <div class="skill-category">
+                    <h3>Backend</h3>
+                    <p>C, C++, Core Programming Concepts, OOP</p>
+                </div>
+                <div class="skill-category">
+                    <h3>Frontend</h3>
+                    <p>HTML5, CSS, JavaScript, Responsive Design</p>
+                </div>
+                <div class="skill-category">
+                    <h3>Database</h3>
+                    <p>SQL Server, Firebase</p>
+                </div>
+            </div>
+        </section>
+
+        <section class="projects">
+            <h2>Project Experience</h2>
+
+            <div class="project-item">
+                <div class="project-header">
+                    <span class="project-name">Motel Management System</span>
+                    <span class="project-tech">SQL Server | PHP | Web</span>
+                </div>
+                <p class="project-desc">A comprehensive web-based management system designed for motel operations.</p>
+                <ul class="project-bullets">
+                    <li>Developed efficient room handling and booking tracking modules.</li>
+                    <li>Designed a structured RDBMS for secure storage of customer and billing records.</li>
+                    <li>Implemented automated billing logic to reduce manual calculation errors.</li>
+                </ul>
+            </div>
+
+            <div class="project-item">
+                <div class="project-header">
+                    <span class="project-name">Laundry Shop Management System</span>
+                    <span class="project-tech">Firebase | Mobile | Real-time</span>
+                </div>
+                <p class="project-desc">Modern management solution for laundry services focusing on real-time tracking.
+                </p>
+                <ul class="project-bullets">
+                    <li>Integrated Firebase Real-time Database for live order tracking and status updates.</li>
+                    <li>Developed intuitive user interface for managing laundry categories and order flows.</li>
+                    <li>Implemented secure order records and customer contact management using Firebase back-end.</li>
+                </ul>
+            </div>
+        </section>
+
+        <section class="education">
+            <h2>Education</h2>
+            <div class="education-item">
+                <span class="edu-school">Uka Tarsadia University (UTU)</span>
+                <span class="edu-date">2023 – 2026</span>
+            </div>
+            <div class="edu-degree">Bachelor of Science in Information Technology (BSC IT)</div>
+        </section>
+
+        <section class="skills">
+            <h2>Key Abilities</h2>
+            <ul class="project-bullets" style="margin-top: -10px;">
+                <li>Strong logical thinking and algorithmic problem-solving skills.</li>
+                <li>Excellence in designing normalized database schemas.</li>
+                <li>Experienced in building responsive and accessible user interfaces.</li>
+                <li>Effective collaborator with a focus on clean, maintainable codebases.</li>
+            </ul>
+        </section>
+    </div>
+
+</body>
+
+</html>
