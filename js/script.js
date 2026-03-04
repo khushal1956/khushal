@@ -95,4 +95,34 @@ document.addEventListener('DOMContentLoaded', () => {
         });
     }
 
+    // 6. Live Portfolio Search
+    const searchInput = document.getElementById('portfolioSearch');
+    if (searchInput) {
+        searchInput.addEventListener('input', (e) => {
+            const query = e.target.value.toLowerCase();
+
+            // Search in skills
+            document.querySelectorAll('.skill-card').forEach(card => {
+                const text = card.innerText.toLowerCase();
+                const parent = card.closest('.col-lg-4, .col-md-6');
+                if (text.includes(query)) {
+                    parent.style.display = 'block';
+                } else {
+                    parent.style.display = 'none';
+                }
+            });
+
+            // Search in projects
+            document.querySelectorAll('.project-card').forEach(card => {
+                const text = card.innerText.toLowerCase();
+                const parent = card.closest('.col-lg-6, .col-md-6');
+                if (text.includes(query)) {
+                    parent.style.display = 'block';
+                } else {
+                    parent.style.display = 'none';
+                }
+            });
+        });
+    }
+
 });
