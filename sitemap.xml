@@ -1,13 +1,13 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-    <url>
-        <loc>https://your-username.github.io/portfolio/</loc>
-        <lastmod>2026-03-04</lastmod>
-        <priority>1.0</priority>
-    </url>
-    <url>
-        <loc>https://your-username.github.io/portfolio/resume.html</loc>
-        <lastmod>2026-03-04</lastmod>
-        <priority>0.8</priority>
-    </url>
+  <url>
+    <loc>https://23bmiit089-stack.github.io/portfolio_Khushal/</loc>
+    <lastmod>2026-03-04</lastmod>
+    <priority>1.0</priority>
+  </url>
+  <url>
+    <loc>https://23bmiit089-stack.github.io/portfolio_Khushal/resume.html</loc>
+    <lastmod>2026-03-04</lastmod>
+    <priority>0.8</priority>
+  </url>
 </urlset>
