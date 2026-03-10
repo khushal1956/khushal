@@ -1,4 +1,20 @@
 document.addEventListener('DOMContentLoaded', () => {
+    // 0. Page Loader Logic
+    const loaderWrapper = document.getElementById('loader-wrapper');
+    document.body.classList.add('loading');
+
+    if (loaderWrapper) {
+        // Animation takes about 2.5s + small buffer
+        setTimeout(() => {
+            loaderWrapper.classList.add('fade-out');
+            document.body.classList.remove('loading');
+
+            // Optional: Re-trigger scroll reveal for hero section specifically
+            // Since it might be hidden during initial load
+            const heroReveal = document.querySelector('#home .reveal');
+            if (heroReveal) heroReveal.classList.add('active');
+        }, 2800);
+    }
 
     // 1. Smooth Scrolling for Navbar Links
     document.querySelectorAll('a[href^="#"]').forEach(anchor => {
